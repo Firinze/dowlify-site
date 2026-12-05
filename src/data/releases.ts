@@ -20,6 +20,38 @@ export const LATEST_MANIFEST_URL =
 
 export const RELEASES: ReleaseEntry[] = [
   {
+    slug: "1-1-0",
+    version: "1.1.0",
+    date: "6 décembre 2026",
+    channel: "Stable",
+    platform: "Windows 11 et Windows 10 (64 bits)",
+    fileName: "DowlifySetup_1.1.0_x64.exe",
+    sizeDisplay: "25,35 Mo",
+    sizeBytes: "26 583 552 octets",
+    downloadUrl:
+      "https://github.com/Firinze/dowlify-site/releases/download/v1.1.0/DowlifySetup_1.1.0_x64.exe",
+    sha256: "2edc9f73617c46f2a50a42e0a259065b3ff0a47100c0adadfb6171ca00a4cc68",
+    summary:
+      "Mise à jour majeure de détection média, de lecture et de stabilité : prise en charge native des flux adaptatifs HLS et DASH avec assemblage vidéo/audio MP4 sans ré-encodage, nettoyage complet des doublons dans l'extension Edge et Chrome, sélecteur de langue audio, fenêtres contextuelles non bloquantes et ouverture silencieuse des fichiers.",
+    added: [
+      "Détection et téléchargement natifs en Rust des flux adaptatifs HLS (y compris AES-128 standard avec clé publique) et DASH VOD, avec assemblage vidéo et audio MP4 sans ré-encodage.",
+      "Sélecteur de langue audio directement dans le menu flottant de l'extension lorsque plusieurs pistes audio sont proposées.",
+      "Page d'options dédiée dans l'extension Microsoft Edge et Google Chrome 1.1.0 pour gérer la liste des sites exclus du panneau média.",
+      "Messages dédiés dans le catalogue multilingue pour les contenus protégés par DRM et les flux en direct continus (sans aucun contournement).",
+    ],
+    improved: [
+      "Nettoyage complet de la détection média dans l'extension : suppression des doublons de segments, seuils internes vidéo et audio, récupération du vrai titre de page dans les lecteurs intégrés et filtrage des requêtes de préchargement.",
+      "Repli automatique des en-têtes HTTP (Referer, Origin, cookies) côté moteur HLS et extension afin d'éviter les refus HTTP 403 sur les serveurs de diffusion tiers.",
+      "Exécution asynchrone des commandes de l'application pour garantir la réactivité permanente des fenêtres de téléchargement et de confirmation.",
+    ],
+    fixed: [
+      "Correction du gel (« ne répond pas ») pouvant survenir sur la fenêtre contextuelle de progression lors d'un échec ou d'une interaction rapide.",
+      "Correction du bouton « Reprendre » après un échec de téléchargement dans la fenêtre contextuelle.",
+      "Suppression de l'apparition fugitive d'une fenêtre de terminal lors des actions « Ouvrir » et « Ouvrir le dossier » grâce à l'appel natif Win32 ShellExecuteW et CREATE_NO_WINDOW.",
+      "Correction de l'assemblage HLS avec piste audio compagnon (erreur d'accès fichier à 100 % et descripteur audio MP4 esds pour une lecture sonore fiable dans tous les lecteurs).",
+    ],
+  },
+  {
     slug: "1-0-1",
     version: "1.0.1",
     date: "26 novembre 2026",

@@ -73,13 +73,14 @@ export const DOC_PAGES: DocPage[] = [
           "Mode Demander (recommandé par défaut) : à chaque téléchargement compatible, vous choisissez « Démarrer », « Télécharger plus tard » ou « Laisser au navigateur ».",
           "Mode Automatique : les types de fichiers autorisés sont confiés directement à Dowlify.",
           "Menu contextuel uniquement : lancez Dowlify manuellement par clic droit sur un lien ou depuis la fenêtre de l'extension.",
-          "Détection média et audio : un bouton « Télécharger avec Dowlify » apparaît sur les lecteurs vidéo et audio compatibles (ainsi que sur les flux audio joués en arrière-plan).",
+          "Détection média et flux adaptatifs : un bouton « Télécharger avec Dowlify » apparaît sur les lecteurs vidéo et audio compatibles (y compris les flux HLS et DASH avec choix de qualité et sélecteur de langue audio lorsque plusieurs pistes sont disponibles).",
+          "Contenus protégés et directs : les flux protégés par DRM et les diffusions en direct continues ne sont jamais contournés et affichent une explication claire dans l'extension.",
         ],
       },
       {
         heading: "3. Exclure des sites web",
         paragraphs: [
-          "Ouvrez la fenêtre de l'extension dans votre navigateur puis activez « Ne pas intercepter ce site » pour laisser certains domaines au navigateur.",
+          "Ouvrez la fenêtre de l'extension dans votre navigateur puis activez « Ne pas intercepter ce site » pour laisser certains domaines au navigateur, ou gérez la liste complète des domaines exclus du panneau média depuis les options de l'extension.",
         ],
       },
     ],
