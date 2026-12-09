@@ -20,6 +20,30 @@ export const LATEST_MANIFEST_URL =
 
 export const RELEASES: ReleaseEntry[] = [
   {
+    slug: "1-1-1",
+    version: "1.1.1",
+    date: "9 décembre 2026",
+    channel: "Stable",
+    platform: "Windows 11 et Windows 10 (64 bits)",
+    fileName: "DowlifySetup_1.1.1_x64.exe",
+    sizeDisplay: "25,35 Mo",
+    sizeBytes: "26 582 016 octets",
+    downloadUrl:
+      "https://github.com/Firinze/dowlify-site/releases/download/v1.1.1/DowlifySetup_1.1.1_x64.exe",
+    sha256: "cabc52f3212ffb187ad446f8e76242276295a6290b54827f8f4bbfb993dd88c7",
+    summary:
+      "Correctif ciblé sur le téléchargement des flux adaptatifs HLS et DASH : routage garanti vers le moteur HLS/DASH même lorsque l'extension transmet un flux extrait par défaut, détection de secours par type de contenu et affichage exact de la taille écrite sur disque.",
+    added: [],
+    improved: [
+      "Détection de secours par en-tête HTTP Content-Type (mpegurl et dash+xml) lors de la sonde afin de prendre en charge les manifestes adaptatifs sans extension dans l'adresse.",
+      "Propagation explicite du type de flux (HLS, DASH ou direct) entre l'extracteur natif, l'extension Microsoft Edge et Google Chrome 1.1.1 et le moteur de téléchargement.",
+    ],
+    fixed: [
+      "Correction d'une régression de la 1.1.0 qui téléchargeait uniquement le fichier d'index .m3u8 (~30 Ko) au lieu de la vidéo complète sur certains lecteurs intégrés (ex. Anime-Sama).",
+      "Synchronisation de la taille finale enregistrée avec la taille réelle du fichier assemblé sur le disque à la fin du téléchargement.",
+    ],
+  },
+  {
     slug: "1-1-0",
     version: "1.1.0",
     date: "6 décembre 2026",

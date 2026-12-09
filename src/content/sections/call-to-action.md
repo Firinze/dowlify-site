@@ -6,5 +6,5 @@ description: "Installez Dowlify gratuitement sur Windows 10 et Windows 11, conne
 button:
   enable: true
   label: "Télécharger Dowlify"
-  link: "https://github.com/Firinze/dowlify-site/releases/download/v1.1.0/DowlifySetup_1.1.0_x64.exe"
+  link: "https://github.com/Firinze/dowlify-site/releases/download/v1.1.1/DowlifySetup_1.1.1_x64.exe"
 ---
